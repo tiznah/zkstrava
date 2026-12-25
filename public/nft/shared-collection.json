@@ -1,0 +1,7 @@
+{
+  "schema": "zkstrava-shared-collection/v1",
+  "collections": {
+    "testnet": { "chainId": 46630, "address": null, "deploymentTransaction": null },
+    "mainnet": { "chainId": 4663, "address": null, "deploymentTransaction": null }
+  }
+}
