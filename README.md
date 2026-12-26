@@ -1,28 +1,30 @@
-[![zkStrava — a 5 km milestone card with no route or GPS coordinates](docs/preview.png)](https://tiznah.gwei.limo/zkstrava/index.html)
+[![zkStrava · A 5 km milestone without a GPS route](docs/preview.png)](https://github.com/tiznah/zkstrava/releases/tag/mac-v0.1.0)
 
-**[Open the studio ↗](https://tiznah.gwei.limo/zkstrava/index.html)** · [Get the local app](https://tiznah.gwei.limo/zkstrava/downloads/zkstrava-local.zip) · [Privacy](PRIVACY.md) · [Full guide](docs/guide.md)
+**[Download zkStrava for Mac ↓](https://github.com/tiznah/zkstrava/releases/download/mac-v0.1.0/zkStrava-0.1.0-macOS.zip)** · [Mac guide](macOS/README.md) · [Privacy](macOS/Resources/PRIVACY.md) · [Notices](THIRD_PARTY_NOTICES.md)
 
-## Verify a 5 km milestone
+Apple silicon · macOS 14+ · [Preview 0.1.0 and checksum](https://github.com/tiznah/zkstrava/releases/tag/mac-v0.1.0)
 
-A synthetic **6.4 km** run becomes a public proof of **at least 5 km**. The exact distance and route stay on your device.
+Unzip and drag **zkStrava** into Applications. This build is signed locally and has no Apple notarization. macOS may block it.
 
-1. Open the [sample milestone](docs/5km.milestone.json) and click **Download raw file**.
-2. In the [studio](https://tiznah.gwei.limo/zkstrava/index.html#studio), choose **Open a milestone file** and select the JSON.
-3. Look for **Verified** and save the artwork. No wallet connection required.
+Encrypt a run and verify a distance milestone offline on your Mac. No server, wallet connection or Node installation required.
 
-The proof checks a distance threshold. It cannot authenticate a physical run. This development setup is unaudited and minting is inactive.
+## Try a 5 km proof
 
-## Build and self-host
+1. Download the [sample milestone](https://github.com/tiznah/zkstrava/raw/refs/heads/main/docs/5km.milestone.json).
+2. Open **zkStrava** and choose **Check public proof**. Select the JSON to verify the 5 km claim.
+3. To make your own, choose **Try sample** for a synthetic 6.4 km run, set a 5 km goal and enter a public wallet address.
 
-Use Node.js 22+ and Circom 2.2.2 in a clean checkout.
+Share only the milestone or artwork. Keep the archive and recovery key separate. This unaudited development proof cannot authenticate a run. The app sends no transactions.
+
+<details>
+<summary>Build from source</summary>
+
+With Xcode Command Line Tools and Python 3 installed, run this from the repo root.
 
 ```sh
-npm ci
-node scripts/setup-zk.mjs
-npm run build:swarm
-npm run local
+python3 macOS/build.py
 ```
 
-Open [the local app](http://127.0.0.1:4174), then run `npm run dev` in a second terminal for [the studio](http://127.0.0.1:4173). A fresh setup creates new proof parameters. Use the [local app](LOCAL_APP.md) to generate a matching proof.
+The app ZIP appears in `macOS/build/`.
 
-[Proof circuit](circuits/README.md) · [Deployment](docs/guide.md#activate-the-shared-collection) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+</details>

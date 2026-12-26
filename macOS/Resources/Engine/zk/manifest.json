@@ -1,0 +1,23 @@
+{
+  "circuitId": "distance-threshold-v1-dev",
+  "protocol": "groth16",
+  "curve": "bn128",
+  "publicSignals": [
+    "commitment",
+    "thresholdMeters",
+    "recipient",
+    "chainId"
+  ],
+  "setup": "development-single-operator",
+  "warning": "UNSAFE FOR PRODUCTION: unaudited circuit and single-operator trusted setup. Does not authenticate Garmin data.",
+  "powersOfTau": 12,
+  "compiler": "circom compiler 2.2.2",
+  "snarkjs": "0.7.6",
+  "sourceSha256": "48f0d35984abf73fbd041ebbaea7acc8ea86cce3d977dc8eed87dc2e69a8d31f",
+  "verifierSha256": "13f7f59937baa7b115ddf2f92cdd218a7adfa731521f31d1f53d2240968025bb",
+  "files": {
+    "distance-threshold-v1-dev.wasm": "fe5b1742d550ecc90cf18d003e38660ddd4979c71f93de89d1ca40ee5911025c",
+    "distance-threshold-v1-dev.zkey": "c3536ee89d9d0c6573d22adcd2c07ba60f76515c19775687362d2c96139f1b6d",
+    "distance-threshold-v1-dev.vkey.json": "56134fcb0d6e2663672d8a824eb48c0b8f2129437aacdb470df19110d01fde4c"
+  }
+}

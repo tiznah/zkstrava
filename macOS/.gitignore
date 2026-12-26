@@ -1,0 +1,10 @@
+/build/
+.DS_Store
+__pycache__/
+*.app/
+# Only synthetic inputs and the public development proving resource are distributed.
+!Resources/sample-run.tcx
+!Tests/Synthetic.fit
+!Resources/Engine/zk/distance-threshold-v1-dev.zkey
+*.zkvault.json
+*recovery-key*.txt
